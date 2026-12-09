@@ -195,6 +195,7 @@ _**Note:** Access to the weekly job lists and the full archive is available with
 # 💰 Compensation negotiation
 * [Considerations to make when negotiating your salary abroad](https://relocate.me/international-jobs/job-search-guide/salary-negotiation-tips)
 * [TechPays](https://techpays.eu/): A tech salary comparison site focused on Europe.
+* 🔨 [Tivrin Offer Compare](https://tivrin.com/tools/offer-compare): Compare international job offers side-by-side across local currencies with 2026 tax estimates, equity vesting charts, and counter-offer scripts.
 * 🎥 [5 mistakes you are making in negotiating your developer salary](https://youtu.be/s_vxsu5nsjw)
 * [Relocation packages explained](https://relocate.me/international-jobs/job-search-guide/relocation-packages)
 * [Relocation package examples](https://relocate.me/blog/working-abroad/relocation-package-examples/)
@@ -215,6 +216,7 @@ _**Note:** Access to the weekly job lists and the full archive is available with
 * 🇸🇬 [An overview of Singapore immigration visa schemes](https://www.hawksford.com/insights-and-guides/immigration-in-singapore)
 * 🇦🇺 [How to migrate to Australia as a software engineer](https://ausdirectmigration.com/how-to-migrate-to-australia-as-a-software-engineer/)
 * 🔨 [Visadb.io](https://visadb.io/search/visas/all) to browse visas worldwide
+* 🔨 [Tivrin Visa & Sponsor Checker](https://tivrin.com/tools/visa-checker): Search verified work-visa sponsor registries (US H-1B, UK Skilled Worker, Singapore EP, and 28 global hiring markets) alongside eligible roles.
 
 
 
