@@ -51,14 +51,13 @@ Tools:
 * [Japan Dev](https://japan-dev.com/japan-jobs-relocation): A hand-curated job board for tech roles in Japan.
 * [Arbeitnow](https://www.arbeitnow.com/jobs-with-relocation): Europe-based positions with relocation assistance/visa sponsorship & salary info.
 
-# 🔖 The Global Move (Substack)
-I started [The Global Move](https://relocateme.substack.com/) in early 2025 as a newsletter and supportive community for people looking for international (tech) jobs.
+# 🔖 Relocate.me Premium & The Global Move
+[Relocate.me Premium](https://relocate.me/premium) is one subscription for our full job board and my newsletter:
 
-Today, it’s almost 10,000 members strong, and each Thursday I share a handpicked list of ~100 jobs (primarily tech roles) that offer visa/relocation assistance. As a result, there’s now an **[archive of 5,000+ relocation-friendly tech jobs](https://relocateme.substack.com/t/relocation-friendly-jobs)**, which continues to grow every week.
+* **The job board:** 1,000+ tech jobs with relocation and visa sponsorship, handpicked, not scraped in bulk. We add around 100 new jobs a week and check every job link daily to remove closed positions.
+* **[The Global Move](https://relocateme.substack.com/):** the Substack newsletter I started in early 2025. It includes a curated job list every Thursday, articles with recruiters on how companies hire, and an **[archive of 5,000+ relocation-friendly tech jobs](https://relocateme.substack.com/t/relocation-friendly-jobs)**.
 
-Starting in January 2026, every weekly job list also includes [remote-from-anywhere tech roles](https://relocateme.substack.com/p/work-from-anywhere-tech-jobs-introductory), alongside relocation-friendly positions.
-
-_**Note:** Access to the weekly job lists and the full archive is available with a [paid subscription](https://relocateme.substack.com/subscribe)._
+_**Note:** Already a paid subscriber to The Global Move on Substack? You don't need to pay again. Sign in to [Relocate.me](https://relocate.me/premium) with the same email address and verify it once._
 
 
 
@@ -81,7 +80,6 @@ _**Note:** Access to the weekly job lists and the full archive is available with
 
 
 # 🔖 Career accelerators
-* [The Global Move](https://globalmove.co): The Global Move is your shortcut to landing a tech job with visa and relocation support. Each week, we handpick hundreds of job opportunities, bring in recruiters and hiring managers for insider insights, and provide expert guidance on resumes and interviews.
 * [Outtalent](https://bit.ly/toouttalent): A career accelerator dedicated to helping software engineers land jobs at top global companies like Google, Meta, and Amazon. They provide coaching, interview prep, and job offer negotiation support. Here’s a [Substack post](https://relocateme.substack.com/p/how-outtalent-helps-engineers-from) explaining in detail how Outtalent works, who it’s actually for, how to join, and what it costs.
 
 
