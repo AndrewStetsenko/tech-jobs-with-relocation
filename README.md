@@ -227,6 +227,7 @@ _**Note:** Already a paid subscriber to The Global Move on Substack? You don't n
 * 🇯🇵 [How to move to Japan from the United States](https://relocate.me/blog/relocation-advice/moving-to-japan-from-us/)
 * 🇸🇮 [Moving to Slovenia for a tech job](https://relocate.me/blog/working-abroad/moving-to-slovenia-for-a-tech-job-the-ultimate-guide/) | [Slovenian coffee guide](https://specialtykava.si/)
 * 🏘️ [Finding housing](https://relocate.me/international-jobs/job-search-guide/finding-housing): A collection of resources that will help you find housing in many countries, along with some basic info that you will need to know about the housing market in these places.
+* [Housing costs before the first paycheck](https://jason-shen2.github.io/catcasa-rental-data/first-pay/) (CatCasa). Ask which bills your employer pays directly, then put the deposit, rent and reimbursement on a calendar to see how much you need up front.
 
 
 
