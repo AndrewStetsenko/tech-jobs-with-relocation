@@ -66,6 +66,7 @@ _**Note:** Already a paid subscriber to The Global Move on Substack? You don't n
 * [@Relocateme](http://t.me/relocateme) Telegram channel with daily actual job alerts
 * [Australian companies providing work visa sponsorship](https://github.com/geshan/au-companies-providing-work-visa-sponsorship) 
 * [Big list of local job boards](https://www.recruitingbrainfood.com/big-list-of-places-to-post-jobs-globally/)
+* [CyberJobs.cc](https://cyberjobs.cc): Cybersecurity-specific job board aggregating 8,500+ open security roles across the US, UK, EU, Canada, and remote directly from employers' own ATS career sites, with country filters, salary benchmarks, and public RSS/XML job feeds.
 * [LinkedIn](https://www.linkedin.com/jobs/): When searching, you should add "relocation," "visa support," or "visa sponsorship" into the keywords tab, and select the city/country/region that's your choice for relocation. Here's an [example](https://www.linkedin.com/jobs/search/?currentJobId=2809004062&geoId=91000000&keywords=visa%20support%20software%20developer&location=European%20Union).
 
 **Note:** You can apply the same approach - typing "relocation" followed by your target job title in the search bar - to other sites (e.g., Indeed or Glassdoor) that, like LinkedIn, have no filter for relocation. Of course, you will find some jobs that don't offer relocation or are not quite what you are looking for, but overall using relevant keywords does a good job at filtering them out. 
